@@ -1,0 +1,87 @@
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background-color:rgb(13,13,13);
+            color:white;
+        }
+
+        .projects-section{
+            min-height:100vh;
+            padding:100px 10%;
+        }
+
+        .projects-section h2{
+            text-align:center;
+            font-size:40px;
+            margin-bottom:60px;
+            position:relative;
+        }
+
+        .projects-section h2::after{
+            content:"";
+            width:80px;
+            height:4px;
+            background:rgb(255,123,0);
+            display:block;
+            margin:10px auto;
+        }
+
+        .projects-container{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+            gap:30px;
+        }
+
+        .project-card{
+            background:#1a1a1a;
+            padding:30px;
+            border-radius:12px;
+            border:1px solid #333;
+            transition:0.3s;
+        }
+
+        .project-card:hover{
+            transform:translateY(-10px);
+            border-color:rgb(255,123,0);
+            box-shadow:0 0 20px rgba(255,123,0,0.2);
+        }
+
+        .project-card h3{
+            color:rgb(255,123,0);
+            margin-bottom:15px;
+        }
+
+        .project-card p{
+            color:#ccc;
+            line-height:1.8;
+            margin-bottom:20px;
+        }
+
+        .project-card button{
+            background:rgb(255,123,0);
+            color:white;
+            border:none;
+            padding:12px 25px;
+            border-radius:5px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        .project-card button:hover{
+            background:rgb(230,110,0);
+        }
+
+        @media(max-width:768px){
+            .projects-section{
+                padding:60px 20px;
+            }
+
+            .projects-section h2{
+                font-size:32px;
+            }
+        }
