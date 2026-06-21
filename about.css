@@ -1,14 +1,15 @@
-*{
+/* *{
     margin:0;
     padding:0;
     box-sizing:border-box;
     font-family:Arial, Helvetica, sans-serif;
-}
+} */
 
 body{
     background-color: rgb(22, 22, 27);
     color:white;
     margin-top: 20px;
+    padding: 0;
 }
 /* Header */
 
@@ -17,7 +18,7 @@ header {
     justify-content: space-between;
     align-items: center;
     padding: 15px 30px;
-    border:2px solid rgb(255, 123, 0);
+    border: solid rgb(255, 123, 0);
     border-radius: 15px;
 }
 

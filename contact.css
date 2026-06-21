@@ -12,7 +12,7 @@ header {
     align-items: center;
     padding: 15px 30px;
     border: solid rgb(255, 123, 0);
-    border-radius: 5px;
+    border-radius: 15px;
 }
 
 h1 {
@@ -57,7 +57,7 @@ nav a:hover {
     min-height: 100vh;
     display: flex;
     justify-content: space-between;
-    
+    margin-bottom: 1px;  
 
 }
 .input label{
@@ -87,6 +87,7 @@ nav a:hover {
     color: white;
 }
 footer{
+    margin-top: 1px;
     text-align: center;
     justify-content: center;
 }
@@ -95,4 +96,9 @@ footer .socials i{
     transition: 0.3s;
     cursor: pointer;
     color: white;
+    margin-left: 10px;
+    text-decoration: none;
+}
+.socials a{
+    text-decoration: none;
 }

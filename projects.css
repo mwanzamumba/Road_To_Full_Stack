@@ -75,6 +75,9 @@
         .project-card button:hover{
             background:rgb(230,110,0);
         }
+        article{
+            border: 1px solid rgb(230,110,0) ;
+        }
 
         @media(max-width:768px){
             .projects-section{
