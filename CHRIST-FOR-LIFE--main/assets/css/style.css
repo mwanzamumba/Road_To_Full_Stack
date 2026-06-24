@@ -1,0 +1,335 @@
+:root {
+    --cfl-ink: #14213d;
+    --cfl-gold: #fca311;
+    --cfl-green: #2a9d8f;
+    --cfl-red: #b23a48;
+    --cfl-soft: #f7f4ef;
+    --cfl-border: rgba(20, 33, 61, 0.12);
+}
+
+body {
+    padding-top: 72px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: var(--cfl-soft);
+    color: #1f2933;
+}
+
+a {
+    color: #0d5c63;
+}
+
+.skip-link {
+    position: fixed;
+    top: .5rem;
+    left: .5rem;
+    z-index: 2000;
+    background: #fff;
+    padding: .5rem .75rem;
+}
+
+.cfl-navbar {
+    background: rgba(20, 33, 61, .97);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .12);
+}
+
+.navbar-brand {
+    letter-spacing: 0;
+}
+
+.btn-cfl {
+    --bs-btn-color: #111827;
+    --bs-btn-bg: var(--cfl-gold);
+    --bs-btn-border-color: var(--cfl-gold);
+    --bs-btn-hover-color: #111827;
+    --bs-btn-hover-bg: #ffb238;
+    --bs-btn-hover-border-color: #ffb238;
+}
+
+.hero-section {
+    position: relative;
+    min-height: 72vh;
+    display: flex;
+    align-items: center;
+    color: #fff;
+    background:
+        linear-gradient(110deg, rgba(20, 33, 61, .92), rgba(13, 92, 99, .75)),
+        url("https://images.unsplash.com/photo-1507692049790-de58290a4334?auto=format&fit=crop&w=1800&q=80") center/cover;
+}
+
+.hero-logo {
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    width: clamp(82px, 10vw, 132px);
+    height: clamp(82px, 10vw, 132px);
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid rgba(255, 255, 255, .9);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, .28);
+    background: #fff;
+    z-index: 2;
+}
+
+.hero-title {
+    max-width: 760px;
+    font-size: clamp(3.6rem, 9vw, 7rem);
+    line-height: 1.03;
+    letter-spacing: 0;
+    font-weight: 900;
+    margin-bottom: 1rem;
+}
+
+.hero-subtitle {
+    max-width: 760px;
+    font-size: clamp(1.45rem, 3vw, 2.25rem);
+    line-height: 1.18;
+    letter-spacing: 0;
+    font-weight: 750;
+    margin-bottom: 1rem;
+}
+
+.hero-panel,
+.info-panel,
+.feature-card,
+.form-panel,
+.auth-card,
+.admin-panel,
+.admin-sidebar,
+.stat-card,
+.side-panel,
+.placeholder-card {
+    background: rgba(255, 255, 255, .92);
+    border: 1px solid var(--cfl-border);
+    border-radius: 8px;
+    box-shadow: 0 14px 36px rgba(20, 33, 61, .08);
+}
+
+.hero-panel {
+    padding: 2rem;
+    color: #172033;
+    backdrop-filter: blur(8px);
+}
+
+.hero-panel .stat {
+    display: block;
+    font-weight: 800;
+    font-size: 1.8rem;
+    line-height: 1.15;
+    margin-bottom: .75rem;
+}
+
+.page-title {
+    max-width: 880px;
+    margin-bottom: 2rem;
+}
+
+.page-title h1,
+.page-title h2 {
+    color: var(--cfl-ink);
+    font-weight: 800;
+    letter-spacing: 0;
+}
+
+.eyebrow {
+    color: var(--cfl-red);
+    font-size: .78rem;
+    font-weight: 800;
+    letter-spacing: .08em;
+    margin-bottom: .45rem;
+    text-transform: uppercase;
+}
+
+.section-heading {
+    margin-bottom: 1rem;
+}
+
+.feature-card,
+.form-panel,
+.info-panel,
+.side-panel,
+.admin-panel,
+.admin-sidebar,
+.placeholder-card {
+    padding: 1.25rem;
+}
+
+.feature-card h2,
+.side-panel h2,
+.info-panel h2,
+.admin-panel h2 {
+    color: var(--cfl-ink);
+}
+
+.media-thumb {
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+}
+
+.gallery-upload-panel {
+    border-bottom: 1px solid var(--cfl-border);
+    padding-bottom: 1rem;
+}
+
+.selected-file-name {
+    color: #667085;
+    font-size: .9rem;
+    overflow-wrap: anywhere;
+}
+
+.media-feature {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+.scripture-quote {
+    border-left: 4px solid var(--cfl-gold);
+    color: var(--cfl-ink);
+    font-weight: 700;
+    padding-left: 1rem;
+}
+
+.hashtag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+}
+
+.hashtag-list a {
+    border: 1px solid var(--cfl-border);
+    border-radius: 999px;
+    padding: .35rem .65rem;
+    text-decoration: none;
+    background: rgba(42, 157, 143, .08);
+}
+
+.value-list {
+    display: grid;
+    gap: .75rem;
+    padding-left: 1.1rem;
+}
+
+.auth-page {
+    min-height: calc(100vh - 72px);
+    display: grid;
+    place-items: center;
+}
+
+.auth-card {
+    width: min(100%, 440px);
+    padding: 2rem;
+}
+
+.auth-card-wide {
+    width: min(100%, 760px);
+}
+
+.admin-sidebar {
+    position: sticky;
+    top: 92px;
+}
+
+.admin-sidebar .nav-link {
+    text-align: left;
+    color: var(--cfl-ink);
+}
+
+.stat-card {
+    padding: 1.25rem;
+}
+
+.stat-card span {
+    display: block;
+    color: #667085;
+    font-weight: 700;
+}
+
+.stat-card strong {
+    display: block;
+    font-size: 2.2rem;
+    color: var(--cfl-ink);
+}
+
+.compact-item {
+    padding: .9rem 0;
+    border-bottom: 1px solid var(--cfl-border);
+}
+
+.compact-item:last-child {
+    border-bottom: 0;
+}
+
+.compact-item strong,
+.compact-item span {
+    display: block;
+}
+
+.compact-item span {
+    color: #667085;
+    font-size: .9rem;
+}
+
+.site-footer {
+    color: #fff;
+    background: #111827;
+}
+
+.site-footer a {
+    color: #fff;
+}
+
+[data-bs-theme="dark"] body {
+    background: #0f172a;
+    color: #e5e7eb;
+}
+
+[data-bs-theme="dark"] .feature-card,
+[data-bs-theme="dark"] .form-panel,
+[data-bs-theme="dark"] .info-panel,
+[data-bs-theme="dark"] .side-panel,
+[data-bs-theme="dark"] .auth-card,
+[data-bs-theme="dark"] .admin-panel,
+[data-bs-theme="dark"] .admin-sidebar,
+[data-bs-theme="dark"] .stat-card,
+[data-bs-theme="dark"] .placeholder-card {
+    background: #172033;
+    border-color: rgba(255, 255, 255, .12);
+    color: #e5e7eb;
+}
+
+[data-bs-theme="dark"] .page-title h1,
+[data-bs-theme="dark"] .page-title h2,
+[data-bs-theme="dark"] .feature-card h2,
+[data-bs-theme="dark"] .info-panel h2,
+[data-bs-theme="dark"] .side-panel h2,
+[data-bs-theme="dark"] .admin-panel h2,
+[data-bs-theme="dark"] .stat-card strong,
+[data-bs-theme="dark"] .admin-sidebar .nav-link,
+[data-bs-theme="dark"] .scripture-quote {
+    color: #f8fafc;
+}
+
+[data-bs-theme="dark"] .selected-file-name {
+    color: #cbd5e1;
+}
+
+@media (max-width: 991.98px) {
+    .hero-section {
+        min-height: auto;
+        padding: 6.5rem 0 4rem;
+    }
+
+    .hero-logo {
+        top: 1rem;
+        right: 1rem;
+        width: 76px;
+        height: 76px;
+        border-width: 3px;
+    }
+
+    .admin-sidebar {
+        position: static;
+    }
+}

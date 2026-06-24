@@ -1,65 +1,173 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="portfolio.css">
-    <title>Mwanza Mumba</title>
-    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link rel="icon" type="image/x-icon" href="favicon.ico">
-
+    <title>Mwanza Mumba</title>
 </head>
-
 <body>
     <header>
         <h1>Mwanza Mumba</h1>
-
         <nav>
-            <a href="portfolio.html">Home</a>
-            <a href="about.html">About</a>
-            <a href="projects.html">Projects</a>
-            <a href="contact.html">Contacts</a>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contacts</a>
         </nav>
     </header>
 
-    <div class="container">
+    <main>
+        <section id="home" class="hero-section">
+            <div class="container">
+                <div class="text">
+                    <p class="h">Hello<span>.</span></p>
+                    <p><span aria-label="line">__</span> I'm Mwanza</p>
+                    <p class="level"><strong>Software Developer</strong></p>
+                    <div class="buttons">
+                        <a class="button p" href="#contact">Got a project?</a>
+                        <a class="button r" href="#projects">My Resume</a>
+                    </div>
+                </div>
 
-        <div class="text">
-            <p class="h">Hello<span>.</span></p>
+                <div class="image">
+                    <img src="me.png" alt="Mwanza Mumba">
+                </div>
+            </div>
 
-            <p><span aria-label="line">__</span> I'm Mwanza</p>
+            <div class="languages">
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>React</li>
+                    <li>Flutter</li>
+                    <li>Git</li>
+                    <li>GitHub</li>
+                    <li>Django</li>
+                    <li>IT Support</li>
+                </ul>
+            </div>
+        </section>
 
-            <p class="level">
-                <strong>Software Developer</strong>
-            </p>
+        <section id="about" class="about-section">
+            <div class="section-heading">
+                <h2>About Me</h2>
+                <p>Passionate about building web and mobile applications with strong IT support experience.</p>
+            </div>
+            <div class="about-grid">
+                <div class="services">
+                    <h3>Services</h3>
+                    <div class="service-item">
+                        <div class="line"></div>
+                        <div class="dot"></div>
+                        <i class="fas fa-laptop"></i>
+                        <h4>IT Support</h4>
+                    </div>
+                    <div class="service-item">
+                        <div class="line"></div>
+                        <div class="dot"></div>
+                        <i class="fas fa-code"></i>
+                        <h4>Web Development</h4>
+                    </div>
+                    <div class="service-item">
+                        <div class="line"></div>
+                        <div class="dot"></div>
+                        <i class="fas fa-mobile-alt"></i>
+                        <h4>App Development</h4>
+                    </div>
+                    <div class="service-item">
+                        <div class="line"></div>
+                        <div class="dot"></div>
+                        <i class="fas fa-cloud"></i>
+                        <h4>Website Hosting</h4>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <h3>Who I Am</h3>
+                    <p>I am a software developer passionate about building web and mobile applications. I enjoy creating solutions from scratch and continuously learning new technologies. Beyond software development I also offer IT support which was my expertise during university.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <h2>3<span>+</span></h2>
+                            <p>Completed Projects</p>
+                        </div>
+                        <div class="stat">
+                            <h2>85<span>%</span></h2>
+                            <p>Client Satisfaction</p>
+                        </div>
+                        <div class="stat">
+                            <h2>2<span>+</span></h2>
+                            <p>Years of Experience</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-            <div class="buttons">
-                <button class="p" type="button"
-                onclick="window.location.href='contact.html'">Got a project?</button>
-                <button class="r" type="button">My Resume</button>
+        <section id="projects" class="projects-section">
+            <div class="section-heading">
+                <h2>My Projects</h2>
+            </div>
+            <div class="projects-container">
+                <div class="project-card">
+                    <h3>Laisha MU Delivery Platform</h3>
+                    <p>A student-focused delivery application developed for Mulungushi University. The platform allows students to order products from town and nearby businesses, providing a convenient and efficient delivery service.</p>
+                    <button type="button" onclick="window.location.href='https://laisheni.web.app'">View Project</button>
+                </div>
+                <div class="project-card">
+                    <h3>AI Audio Captioning System</h3>
+                    <p>An AI-powered system that automatically converts speech into captions for television and online content. The solution improves accessibility through automated speech recognition and caption generation.</p>
+                    <button type="button">View Project</button>
+                </div>
+                <div class="project-card">
+                    <h3>Electronic POS System</h3>
+                    <p>A modern Point of Sale system designed to manage inventory, customer transactions, sales records, stock monitoring, and reporting for businesses.</p>
+                    <button type="button">View Project</button>
+                </div>
+                <div class="project-card">
+                    <h3>Auto Shop Management System</h3>
+                    <p>A comprehensive garage management solution featuring inventory tracking, automated reordering, role-based dashboards, sales management, and customer records.</p>
+                    <button type="button">View Project</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="section-heading">
+                <h2>Contact</h2>
+                <p>Have a project? Let's talk.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-right">
+                    <h3><span>____________</span> Contacts</h3>
+                    <p>Have a project?</p>
+                    <p>Let's talk!</p>
+                </div>
+                <form class="contact-form" action="" method="post">
+                    <label for="contact-name">Name</label>
+                    <input type="text" id="contact-name" name="name" required>
+                    <label for="contact-email">Email</label>
+                    <input type="email" id="contact-email" name="email" required>
+                    <label for="contact-message">Message</label>
+                    <textarea id="contact-message" name="message" rows="6" required></textarea>
+                    <button type="submit">Submit</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div>
+            <h2>Mwanza Mumba</h2>
+            <p>&copy; 2026 Designed with love, all rights reserved for Mwanza Mumba</p>
+            <div class="socials">
+                <a href="mailto:mwanzamumba24@gmail.com" target="_blank"><i class="fa-solid fa-envelope"></i></a>
+                <a href="https://github.com/mwanzamumba" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/mwanza-mumba" target="_blank"><i class="fab fa-linkedin"></i></a>
             </div>
         </div>
-
-        <div class="image">
-            <img src="me.png" alt="Mwanza Mumba">
-        </div>
-
-    </div>
-
-    <div class="languages">
-        <ul>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript</li>
-            <li>React</li>
-            <li>Flutter</li>
-            <li>Git</li>
-            <li>GitHub</li>
-            <li>Django</li>
-            <li>IT Support</li>
-        </ul>
-    </div>
-    
-
+    </footer>
 </body>
 </html>

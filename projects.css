@@ -88,3 +88,13 @@
                 font-size:32px;
             }
         }
+        @media(min-width: 768px){
+            .projects-section{
+                padding: clamp(1rem,2rem,3rem);
+            }
+            .projects-section h2{
+                font-size: 2rem;
+            }
+        };
+            
+        

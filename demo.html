@@ -6,38 +6,98 @@
         <title>Demo Semantics</title>
     </head>
     <body>
-        <header>
-            <nav>
-                <li>1</li>
-                <li>2</li>
-                <li>3</li>
-            </nav>
-        </header>
+<header>
+    <img src="logo.png" alt="logo">
+    <nav>
+        <a href="home">Home</a>
+        <a href="list">list</a>
+        <a href="say">Say</a>
+        <a href="">fd</a>
+        <a href="">224</a>
+    </nav>
+    <style>
+        header{
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            padding: 15px 30px;
+        }
+        img{
+            margin: 0;
 
-        <main>
-            <section>
-                <h1><strong>ILYASHI LIKAYA</strong></h1>
-                <article>
-                    <h2></h2>
-                </article>
-            </section>
-        </main>
-        <article>
-            <form action="">
-                <h2><mark title="wagwan">Hello</mark></h2>
-                <p>H <del>2</del>O</p>
-                <div class="inputs">
-                    <input type="email"
-                    placeholder=""
-                    required
-                    >
-                    <input type="password"
+        }
 
-                    >
-                    
-                </div>
-            </form>
-        </article>
+        nav a{
+            padding: 10px;
+            margin-left: 20px;
+            text-decoration: none;
+            font-size: 12;
+        }
+        .container{
+            display: grid;
+            
+            
+        }
+        .container .card{
+            border: solid brown;
+            padding: 20px;
+            margin-left: 20px;
+        }
+        .container .cards{
+            display: flex;
+            gap: 30px;
+            justify-self: center;
+            grid-template-columns: repeat(auto-fit,minmax(300,1fr));
+        }
+        .container .card:hover{
+            border: solid rgb(225, 93, 11);
+            transform: translateY(-10px)
+        }
+
+    </style>
+    
+</header>
+<div class="container">
+    <div class="cards">
+        <div class="card">
+            <h2>Mwazna</h2>
+            <p>sdjf,vmdn  A student-focused delivery application developed for
+                Mulungushi University. The platform allows students 
+                to order products from town and nearby businesses,
+                providing a convenient and efficient delivery service.</p>
+            <button>Wagwan</button>
+        </div>
+        <div class="card">
+            <h2>lkdna</h2>
+            <p>sjksdmdn
+                A student-focused delivery application developed for
+                Mulungushi University. The platform allows students 
+                to order products from town and nearby businesses,
+                providing a convenient and efficient delivery service.
+            </p>
+            <button>Wagwan</button>
+        </div>
+        <div class="card">
+            <h2>lkdna</h2>
+            <p>sjksdmdn</p>
+            <button>Wagwan   A student-focused delivery application developed for
+                Mulungushi University. The platform allows students 
+                to order products from town and nearby businesses,
+                providing a convenient and efficient delivery service.</button>
+        </div>
+        <div class="card">
+            <h2>lkdna</h2>
+            <p>sjksdmdn
+                A student-focused delivery application developed for
+                Mulungushi University. The platform allows students 
+                to order products from town and nearby businesses,
+                providing a convenient and efficient delivery service.
+            </p>
+            <button>Wagwan</button>
+        </div>
+    </div>
+    
+</div>
     </body>
         <footer>
             <p>&copy; 2026 Demo HTML semantics</p>

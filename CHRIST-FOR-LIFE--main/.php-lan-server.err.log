@@ -1,0 +1,40 @@
+[Mon Jun 22 06:09:49 2026] PHP 8.2.12 Development Server (http://0.0.0.0:8001) started
+[Mon Jun 22 06:10:20 2026] 127.0.0.1:50094 Accepted
+[Mon Jun 22 06:10:21 2026] 127.0.0.1:50094 Closing
+[Mon Jun 22 06:11:00 2026] 10.216.22.210:52529 Accepted
+[Mon Jun 22 06:11:00 2026] 10.216.22.210:52529 Closing
+[Mon Jun 22 06:14:11 2026] 10.216.22.120:33530 Accepted
+[Mon Jun 22 06:14:11 2026] 10.216.22.120:33532 Accepted
+[Mon Jun 22 06:14:11 2026] 10.216.22.120:33530 Closing
+[Mon Jun 22 06:14:11 2026] 10.216.22.120:33538 Accepted
+[Mon Jun 22 06:14:11 2026] 10.216.22.120:33532 [200]: GET /assets/css/style.css
+[Mon Jun 22 06:14:11 2026] 10.216.22.120:33532 Closing
+[Mon Jun 22 06:14:11 2026] 10.216.22.120:33538 [200]: GET /firebase/firebase-config.js
+[Mon Jun 22 06:14:11 2026] 10.216.22.120:33538 Closing
+[Mon Jun 22 06:14:12 2026] 10.216.22.120:33544 Accepted
+[Mon Jun 22 06:14:12 2026] 10.216.22.120:33544 [200]: GET /assets/js/app.js
+[Mon Jun 22 06:14:12 2026] 10.216.22.120:33544 Closing
+[Mon Jun 22 06:14:14 2026] 10.216.22.120:33550 Accepted
+[Mon Jun 22 06:14:14 2026] 10.216.22.120:33550 Closing
+[Mon Jun 22 06:14:49 2026] 10.216.22.120:33574 Accepted
+[Mon Jun 22 06:14:50 2026] 10.216.22.120:33576 Accepted
+[Mon Jun 22 06:14:50 2026] 10.216.22.120:33574 Closing
+[Mon Jun 22 06:14:50 2026] 10.216.22.120:33576 [200]: GET /assets/css/style.css
+[Mon Jun 22 06:14:50 2026] 10.216.22.120:33576 Closing
+[Mon Jun 22 06:14:50 2026] 10.216.22.120:33578 Accepted
+[Mon Jun 22 06:14:50 2026] 10.216.22.120:33580 Accepted
+[Mon Jun 22 06:14:50 2026] 10.216.22.120:33578 [200]: GET /assets/images/hour-of-praise.jpg
+[Mon Jun 22 06:14:50 2026] 10.216.22.120:33582 Accepted
+[Mon Jun 22 06:14:50 2026] 10.216.22.120:33580 [200]: GET /firebase/firebase-config.js
+[Mon Jun 22 06:14:50 2026] 10.216.22.120:33582 [200]: GET /assets/js/app.js
+[Mon Jun 22 06:14:50 2026] 10.216.22.120:33578 Closing
+[Mon Jun 22 06:14:50 2026] 10.216.22.120:33580 Closing
+[Mon Jun 22 06:14:50 2026] 10.216.22.120:33582 Closing
+[Mon Jun 22 06:14:51 2026] 10.216.22.120:33584 Accepted
+[Mon Jun 22 06:14:51 2026] 10.216.22.120:33584 Closing
+[Mon Jun 22 06:27:47 2026] 10.216.22.210:63766 Accepted
+[Mon Jun 22 06:27:47 2026] 10.216.22.210:63766 Closing
+[Mon Jun 22 06:43:08 2026] 10.216.22.210:49153 Accepted
+[Mon Jun 22 06:43:09 2026] 10.216.22.210:49153 Closing
+[Mon Jun 22 06:50:22 2026] 10.216.22.210:64407 Accepted
+[Mon Jun 22 06:50:22 2026] 10.216.22.210:64407 Closing

@@ -136,6 +136,7 @@ nav a:hover {
     gap: 15px;
     padding: 0;
     margin: 0;
+    justify-content: center;
 }
 
 .languages li {
@@ -147,7 +148,285 @@ nav a:hover {
     font-family: sans-serif;
 }
 
-/* Mobile */
+.section-heading {
+    max-width: 900px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.section-heading h2,
+.section-heading h3 {
+    color: white;
+    margin-bottom: 15px;
+    font-size: 2.5rem;
+}
+
+.section-heading p {
+    color: #ccc;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.about-section,
+.projects-section,
+.contact-section {
+    padding: 80px 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.about-grid,
+.contact-grid {
+    display: flex;
+    gap: 60px;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+.services,
+.about-content,
+.contact-right,
+.contact-form {
+    flex: 1 1 320px;
+}
+
+.services h3,
+.about-content h3 {
+    font-size: 2rem;
+    margin-bottom: 25px;
+    color: white;
+}
+
+.service-item {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.service-item i {
+    font-size: 35px;
+    color: white;
+    width: 40px;
+}
+
+.service-item h4 {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.about-content p {
+    color: white;
+    line-height: 1.8;
+    font-size: 18px;
+    margin-bottom: 40px;
+    font-family: sans-serif;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.stat {
+    flex: 1;
+    min-width: 160px;
+}
+
+.stat h2 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    color: rgb(255, 123, 0);
+}
+
+.stat span {
+    color: rgb(255, 123, 0);
+}
+
+.stat p {
+    margin: 0;
+    color: white;
+    font-size: 16px;
+    font-family: sans-serif;
+}
+
+.projects-section {
+    background-color: rgb(13, 13, 13);
+}
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.project-card {
+    background: #1a1a1a;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #333;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    border-color: rgb(255, 123, 0);
+    box-shadow: 0 0 20px rgba(255, 123, 0, 0.2);
+}
+
+.project-card h3 {
+    color: rgb(255, 123, 0);
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    color: #ccc;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.project-card button {
+    background: rgb(255, 123, 0);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.project-card button:hover {
+    background: rgb(230, 110, 0);
+}
+
+.contact-grid {
+    align-items: stretch;
+}
+
+.contact-right {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 300px;
+}
+
+.contact-right span {
+    color: rgb(255, 123, 0);
+}
+
+.contact-right h3 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.contact-right p {
+    color: white;
+    font-size: 1.4rem;
+    margin: 10px 0;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.contact-form label {
+    color: #ccc;
+    font-size: 0.95rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 16px;
+    background-color: rgb(13, 13, 13);
+    color: white;
+    outline: none;
+    border: 1px solid #444;
+    border-radius: 8px;
+}
+
+.contact-form button {
+    width: fit-content;
+    padding: 12px 28px;
+    background-color: rgb(255, 123, 0);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+footer {
+    padding: 40px 50px;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+footer h2 {
+    margin-bottom: 12px;
+    color: rgb(255, 123, 0);
+}
+
+footer p {
+    color: #bbb;
+    margin-bottom: 16px;
+}
+
+footer .socials {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+}
+
+footer .socials i {
+    font-size: 20px;
+    color: white;
+    transition: 0.3s;
+}
+
+footer .socials a:hover i {
+    color: rgb(255, 123, 0);
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.button.p,
+.button.r,
+.container .buttons button.p,
+.container .buttons button.r {
+    min-width: 130px;
+    border-radius: 5px;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.button.p,
+.container .buttons button.p {
+    color: white;
+    cursor: pointer;
+    border: none;
+    background-color: rgb(255, 123, 0);
+}
+
+.button.r,
+.container .buttons button.r {
+    color: white;
+    cursor: pointer;
+    border: 2px solid rgb(255, 123, 0);
+    background-color: transparent;
+}
 
 @media (max-width: 768px) {
 
